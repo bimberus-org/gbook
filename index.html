@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nie sposó b przejść obojętnie obok tej książki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Strona główna</a></li>
+                <li><a href="#about">O książce</a></li>
+                <li><a href="#author">O autorze</a></li>
+                <li><a href="#reviews">Recenzje</a></li>
+                <li><a href="#order">Zamów</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <img src="Okładka książki.jpg" alt="Okładka książki" class="book-cover">
+                <div class="book-info">
+                    <h1>Nie sposó b przejść obojętnie obok tej książki</h1>
+                    <p class="book-description">Ta niezwykła książka wydana w twardej oprawie bogato ilustrowana idealna na prezent dla kogoś, kto choć w części, może jako małe dziecko miało kontakt z "Mazowszem", gdy autor opisuje kilka pokoleń. A także dla tych, którzy chcieliby poznać życie artystów naszego dobra Narodowej Kultury – Państwowego Zespołu Ludowego Pieśni i Tańca "Mazowsze" im. Tadeusza Sygietyńskiego, od początków jego powstania.</p>
+                    <a href="#order" class="cta-button">Zamów teraz</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>O książce</h2>
+                <div class="book-details">
+                    <p><strong>Oprawa:</strong> Twarda</p>
+                    <p><strong>Liczba stron:</strong> 249</p>
+                    <p><strong>ISBN:</strong> 978-83-63016-56-2</p>
+                    <p><strong>Rok wydania:</strong> 2025</p>
+                    <p><strong>Druk, lamanie, oprawa:</strong> Oficyna Drukarska Jacek Chmielewski</p>
+                    <p><strong>Dystrybucja:</strong> ZOLLA Alicja Lichocka</p>
+                    <p><strong>Stan:</strong> Nowa</p>
+                    <p><strong>Cena:</strong> 97,00 zł + wysyłka InPost 11,99 zł</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="author" class="author">
+            <div class="container">
+                <h2>O autorze</h2>
+                <p>Giedymin Wróblewski to polski aktor znany z różnych ról w różnych filmach i serialach telewizyjnych. Niektóre z jego znanych prac to "Jak zostać gwiazdą", "Miłość jak miód" i "Les Nouveaux Exploits d'Arsene Lupi". Wystąpił także w odcinkach popularnych seriali telewizyjnych, takich jak "Pielęgniarki", "Na sygnale", "Dylematu 5", "Dzielnica Strachu"...</p>
+                <p>Praca choreograficzna Giedymina Wróblewskiego charakteryzuje się kilkoma wyjątkowymi cechami:</p>
+                <ul>
+                    <li><strong>Oryginalność:</strong> Wróblewski często łączy elementy tradycyjnego tańca ludowego z nowoczesnymi formami, tworząc unikalne choreografie.</li>
+                    <li><strong>Dynamika:</strong> Jego tańce są pełne energii i ruchu, co sprawia, że są fascynujące dla widzów.</li>
+                    <li><strong>Staranność:</strong> bada i uwzględnia kulturowe korzenie tańców, co nadaje jego choreografiom głębię i autentyczność.</li>
+                    <li><strong>Wrażliwość na muzykę:</strong> Jego tańce są ściśle związane z muzyką, co sprawia, że są harmonijne i estetyczne</li>
+                    <li><strong>Zróżnicowanie:</strong> potrafi tworzyć choreografie dla różnych grup wiekowych i poziomów zaawansowania, co pokazuje jego elastyczność i umiejętności dostosowania się do różnych potrzeb.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <h2>Recenzje</h2>
+                <div class="review">
+                    <p>To ciekawa książka pełna osobistych przemyśleń i refleksji jest zasobnym opracowaniem o wymiarze naukowym tego wszystkiego co wiąże sie z Zespołem Mazowsze i nierozerwanie z hasłem Sygietyńscy, a zwłaszcza okresem dyrektorowania Zespołem przez Mirę Zimińską-Sygietyńską do Jej śmierci. Na pewno zainteresuje czytelników pragnących poznawać historię z szczególnym uwzględnieniem aspektów narodowej kultury. Ta książka to wiedza i rozrywka.</p>
+                    <p class="reviewer">Andrzej Iłowski, Dziennikarz dokumentalista, Redaktor TVP programów publicystycznych, Filmowiec.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="order" class="order">
+            <div class="container">
+                <h2>Zamów teraz Edycja limitowana</h2>
+                <form id="orderForm">
+                    <div class="form-group">
+                        <label for="name">Imię i nazwisko:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Adres do wysyłki:</label>
+                        <textarea id="address" name="address" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Wyślij zamówienie</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Wszystkie prawa zastrzeżone</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
